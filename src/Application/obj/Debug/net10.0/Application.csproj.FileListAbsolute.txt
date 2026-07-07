@@ -13,3 +13,4 @@
 /home/monzon/projetos/UrlShortener/src/Application/obj/Debug/net10.0/refint/Application.dll
 /home/monzon/projetos/UrlShortener/src/Application/obj/Debug/net10.0/Application.pdb
 /home/monzon/projetos/UrlShortener/src/Application/obj/Debug/net10.0/ref/Application.dll
+/home/monzon/projetos/UrlShortener/src/Application/obj/Debug/net10.0/Application.sourcelink.json
