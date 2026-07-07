@@ -105,11 +105,33 @@ GET /api/urls/{code}
 
 ## 🧪 Testes
 
-Para executar os testes (se houver projeto de testes):
+O projeto inclui testes unitários para validar a lógica da aplicação. Os testes utilizam xUnit e Moq para mocking.
+
+### Executar todos os testes
 
 ```bash
 dotnet test
 ```
+
+### Executar testes de um projeto específico
+
+```bash
+dotnet test tests/Application.Tests
+```
+
+### Executar testes com cobertura de código
+
+```bash
+dotnet test /p:CollectCoverageFlag=true
+```
+
+### Exemplos de Testes
+
+**CreateShortUrlHandlerTests** - Valida a criação de URLs encurtadas:
+- Testa se a URL é criada corretamente
+- Verifica se o ID gerado é válido
+- Confirma se os dados são salvos no banco de dados
+- Valida chamadas aos métodos de persistência
 
 ## 📁 Estrutura de Pastas
 
@@ -136,6 +158,9 @@ UrlShortener/
 │       ├── Repositories/       # Padrão Repository
 │       ├── Configurations/     # Configurações do EF Core
 │       └── DependencyInjection/# Injeção de dependências
+├── tests/
+│   └── Application.Tests/      # Testes da camada Application
+│       └── CreateShortUrlHandlerTests.cs
 ├── docker-compose.yml          # Configuração do Docker
 ├── UrlShortener.slnx           # Solution file
 └── README.md                   # Este arquivo
